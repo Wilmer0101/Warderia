@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KiddoCare Dashboard</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13a4ec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Public Sans"]
+          },
+          borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="flex h-screen">
+<aside class="w-64 bg-background-light dark:bg-background-dark border-r border-slate-200 dark:border-slate-800 flex flex-col">
+<div class="flex items-center gap-2 h-16 px-6 border-b border-slate-200 dark:border-slate-800">
+<div class="text-primary">
+<svg class="feather feather-smile" fill="none" height="28" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" x2="9.01" y1="9" y2="9"></line><line x1="15" x2="15.01" y1="9" y2="9"></line></svg>
+</div>
+<h1 class="text-xl font-bold text-slate-900 dark:text-white">KiddoCare</h1>
+</div>
+<nav class="flex-1 px-4 py-6 space-y-2">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg bg-primary/10 text-primary font-semibold" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-primary/10 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">child_care</span>
+<span>Children</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-primary/10 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span>Staff</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-primary/10 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">receipt_long</span>
+<span>Billing</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg hover:bg-primary/10 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">assessment</span>
+<span>Reports</span>
+</a>
+</nav>
+</aside>
+<div class="flex-1 flex flex-col overflow-hidden">
+<header class="flex items-center justify-between h-16 px-6 border-b border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark">
+<div>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Dashboard</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">Welcome back, Sarah! Here's a snapshot of your daycare's current status.</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">notifications</span>
+<span class="absolute top-1 right-1 block h-2 w-2 rounded-full bg-primary ring-2 ring-background-light dark:ring-background-dark"></span>
+</button>
+<div class="flex items-center gap-3">
+<img alt="User avatar" class="size-10 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiFVh6jZqHZUbm2jJFaLTJu8nqTcuLc1Q36FYo5fZrEkarzHwtUEWfs2898-5OKBrNlg8nq0TjUzP1EbErI225FU0oml0U71XJYw__LybjZ7KX3xO_GKPONfOWO1kFSUSrAOugkoxLkZHnvHBjTfgBT0GLpknzjxv4gI2Wm9gOg5rYD1eSUVS-yfIvzAbXy3-WjvbzMqFrlUzeZtY1QSAE7SiraDoKURpLH484ZKQO8eQgF-iUz9v1R3CNfOjWxaxTW62xA717Q8w"/>
+<div>
+<p class="font-semibold text-slate-900 dark:text-white">Sarah Connor</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Administrator</p>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto p-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+<div class="bg-white dark:bg-slate-900/50 p-6 rounded-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="p-3 rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary text-3xl">child_friendly</span>
+</div>
+<div>
+<p class="text-sm text-slate-500 dark:text-slate-400">Total Children Enrolled</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">75</p>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900/50 p-6 rounded-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="p-3 rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary text-3xl">chair</span>
+</div>
+<div>
+<p class="text-sm text-slate-500 dark:text-slate-400">Available Spots</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">10</p>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900/50 p-6 rounded-xl shadow-sm">
+<div class="flex items-center gap-4">
+<div class="p-3 rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-primary text-3xl">event</span>
+</div>
+<div>
+<p class="text-sm text-slate-500 dark:text-slate-400">Upcoming Events</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">3</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 bg-white dark:bg-slate-900/50 p-6 rounded-xl shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-semibold text-slate-900 dark:text-white">Upcoming Events</h3>
+<div class="flex items-center gap-2">
+<button class="p-1 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">chevron_left</span>
+</button>
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">October 2024</span>
+<button class="p-1 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center text-sm">
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">S</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">M</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">T</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">W</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">T</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">F</div>
+<div class="font-bold text-slate-500 dark:text-slate-400 py-2">S</div>
+<div class="text-slate-400 dark:text-slate-600 py-2">29</div>
+<div class="text-slate-400 dark:text-slate-600 py-2">30</div>
+<div class="py-2">1</div>
+<div class="py-2">2</div>
+<div class="py-2">3</div>
+<div class="py-2">4</div>
+<div class="py-2 relative">
+                5
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-primary"></span>
+</div>
+<div class="py-2">6</div>
+<div class="py-2">7</div>
+<div class="py-2">8</div>
+<div class="py-2">9</div>
+<div class="py-2">10</div>
+<div class="py-2">11</div>
+<div class="py-2">12</div>
+<div class="py-2">13</div>
+<div class="bg-primary text-white rounded-full py-2">14</div>
+<div class="py-2">15</div>
+<div class="py-2">16</div>
+<div class="py-2">17</div>
+<div class="py-2 relative">
+                18
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-primary"></span>
+</div>
+<div class="py-2">19</div>
+<div class="py-2">20</div>
+<div class="py-2">21</div>
+<div class="py-2">22</div>
+<div class="py-2">23</div>
+<div class="py-2">24</div>
+<div class="py-2 relative">
+                25
+                <span class="absolute bottom-1 left-1/2 -translate-x-1/2 h-1 w-1 rounded-full bg-primary"></span>
+</div>
+<div class="py-2">26</div>
+<div class="py-2">27</div>
+<div class="py-2">28</div>
+<div class="py-2">29</div>
+<div class="py-2">30</div>
+<div class="py-2">31</div>
+<div class="text-slate-400 dark:text-slate-600 py-2">1</div>
+</div>
+</div>
+<div class="lg:col-span-1 bg-white dark:bg-slate-900/50 p-6 rounded-xl shadow-sm">
+<h3 class="text-lg font-semibold mb-4 text-slate-900 dark:text-white">Important Announcements</h3>
+<div class="space-y-6">
+<div>
+<div class="flex items-start gap-4">
+<img alt="Playground equipment" class="w-20 h-20 object-cover rounded-lg flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCEITm-FnZbDygFBTBr57aghLijSfWFi7tS-t0QgiEz5yGQ4DRI2sHmQxXLLNjb37rMtWSG-ZjFXbjsj8bha9BKWt74hkifOMy1BsLFLD3L3Ea-CJw2c1peXPG6nxBlMeE3cChtGrQKCcCDKmOdDPs6QpO90eCkilhuKmLWpSPf-gaxLnJKyKPuqPCDtD0ciVL6NnQXfP539xTAY7fCcEM2At29flHs5gTrWbe37ncbZtDzxUOcNLn5VKBW4uc9WJqT7e2oHMf6xc"/>
+<div>
+<p class="font-semibold text-slate-800 dark:text-slate-200">New Playground Equipment</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Installation is complete! Safety guidelines will be provided.</p>
+</div>
+</div>
+</div>
+<div>
+<div class="flex items-start gap-4">
+<img alt="Parent-teacher conference" class="w-20 h-20 object-cover rounded-lg flex-shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-s4rOED2pXiIdkoPTJu7YFp_pyzFf5UlpGF7lysjZAa9FLd86_C5mz-Nty3dt769SnkC5bmhJhe1qkvmhCalnZsdhwV5P65pyHGbs__OkZSNsXFrM8JbGUBQsT-g5ZJxXNRas3u4R1zSztunMsJQCg5eeWCjFnizZ2TYGycrXVvsM7tqtRlcwNQZhqJvrcE1793kq7zdIrbCFIwbFNqtlZ9nKtmG9vIEAYJpghfhlMnKmESzbfGD0MN2p9myANpMcn4gXxW4M2yM"/>
+<div>
+<p class="font-semibold text-slate-800 dark:text-slate-200">Parent-Teacher Conferences</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Scheduling is now open. Please use the online portal to book a slot.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
